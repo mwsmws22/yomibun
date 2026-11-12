@@ -98,6 +98,7 @@ export type ProfileOptions = {
     dictionaries: DictionariesOptions;
     parsing: ParsingOptions;
     anki: AnkiOptions;
+    bunpro: BunproOptions;
     sentenceParsing: SentenceParsingOptions;
     inputs: InputsOptions;
     clipboard: ClipboardOptions;
@@ -381,6 +382,12 @@ export type ClipboardOptions = {
     enableSearchPageMonitor: boolean;
     autoSearchContent: boolean;
     maximumSearchLength: number;
+};
+
+export type BunproOptions = {
+    enable: boolean;
+    /** Color the Bunpro mark by cloze / sentences / translation. Advanced. */
+    colorStudyModes: boolean;
 };
 
 export type AccessibilityOptions = {
