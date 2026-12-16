@@ -748,29 +748,29 @@ describe('OptionsUtil', () => {
         expect(optionsUpdated).toStrictEqual(optionsExpected);
     });
 
-    test('Version 78 adds bunpro.enable to every profile', async () => {
-        const optionsUtil = new OptionsUtil();
-        await optionsUtil.prepare();
-
-        const options = /** @type {import('core').SafeAny} */ (createOptionsUpdatedTestData1());
-        options.version = 77;
-        delete options.profiles[0].options.bunpro;
-        const optionsUpdated = structuredClone(await optionsUtil.update(options));
-
-        expect(optionsUpdated.version).toStrictEqual(79);
-        expect(optionsUpdated.profiles[0].options.bunpro).toStrictEqual({enable: false, colorStudyModes: false});
-    });
-
-    test('Version 79 adds bunpro.colorStudyModes', async () => {
+    test('Version 79 adds bunpro.enable to every profile', async () => {
         const optionsUtil = new OptionsUtil();
         await optionsUtil.prepare();
 
         const options = /** @type {import('core').SafeAny} */ (createOptionsUpdatedTestData1());
         options.version = 78;
+        delete options.profiles[0].options.bunpro;
+        const optionsUpdated = structuredClone(await optionsUtil.update(options));
+
+        expect(optionsUpdated.version).toStrictEqual(80);
+        expect(optionsUpdated.profiles[0].options.bunpro).toStrictEqual({enable: false, colorStudyModes: false});
+    });
+
+    test('Version 80 adds bunpro.colorStudyModes', async () => {
+        const optionsUtil = new OptionsUtil();
+        await optionsUtil.prepare();
+
+        const options = /** @type {import('core').SafeAny} */ (createOptionsUpdatedTestData1());
+        options.version = 79;
         options.profiles[0].options.bunpro = {enable: true};
         const optionsUpdated = structuredClone(await optionsUtil.update(options));
 
-        expect(optionsUpdated.version).toStrictEqual(79);
+        expect(optionsUpdated.version).toStrictEqual(80);
         expect(optionsUpdated.profiles[0].options.bunpro).toStrictEqual({enable: true, colorStudyModes: false});
     });
 
