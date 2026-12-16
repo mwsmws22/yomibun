@@ -58,7 +58,7 @@ Artifacts are written to `builds/` (`yomibun-chrome.zip`,
 ## Privacy
 
 See [docs/privacy.html](./docs/privacy.html) (published at
-<https://mwsmws22.github.io/yomitan/privacy.html>).
+<https://mwsmws22.github.io/yomibun/privacy.html>).
 
 ## Credits
 

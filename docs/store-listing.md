@@ -27,8 +27,8 @@ No ads, no tracking, no author-side servers. Free and open source (GPL-3.0).
 
 YomiBun is an independent project, not affiliated with Yomitan or Bunpro Inc.
 
-Source (bunpro-release branch): https://github.com/mwsmws22/yomitan/tree/bunpro-release
-Privacy policy: https://mwsmws22.github.io/yomitan/privacy.html
+Source (bunpro-release branch): https://github.com/mwsmws22/yomibun/tree/bunpro-release
+Privacy policy: https://mwsmws22.github.io/yomibun/privacy.html
 ```
 
 ## AMO reviewer note (resubmission / appeal)
@@ -57,7 +57,7 @@ unique feature set instead of restating Yomitan's description. Store-facing
 branding (name YomiBun, icons, extension IDs, privacy policy) is separate so
 users cannot confuse the two add-ons. All source, including the exact fork
 delta on the bunpro-release branch, is public:
-https://github.com/mwsmws22/yomitan/tree/bunpro-release
+https://github.com/mwsmws22/yomibun/tree/bunpro-release
 
 We believe the Bunpro workflow is a unique set of features not available in
 Yomitan and ask that the add-on be reconsidered. We're happy to adjust the
