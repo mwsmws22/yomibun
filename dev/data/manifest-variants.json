@@ -3,7 +3,7 @@
         "manifest_version": 3,
         "name": "YomiBun",
         "version": "$YOMITAN_VERSION",
-        "description": "Yomitan fork with Bunpro reviews from Japanese dictionary entries",
+        "description": "Japanese pop-up dictionary with Bunpro sync: see, add and remove Bunpro reviews while you read.",
         "author": {
             "email": "mwsmws22@users.noreply.github.com"
         },

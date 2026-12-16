@@ -1,7 +1,7 @@
 {
     "name": "yomitan",
     "version": "0.0.0",
-    "description": "Japanese pop-up dictionary extension for Chrome and Firefox.",
+    "description": "YomiBun: Japanese pop-up dictionary with Bunpro review sync for Chrome and Firefox.",
     "directories": {
         "test": "test"
     },
