@@ -2,48 +2,32 @@
 
 Copy for the Chrome Web Store / Firefox AMO product pages.
 
-## Short description (manifest / store summary, 95 chars)
+## Short description (manifest / store summary, 125 chars)
 
-> Japanese pop-up dictionary with Bunpro sync: see, add and remove Bunpro reviews while you read.
+> Japanese pop-up dictionary with Bunpro built in: see review status, add words to Bunpro reviews, and remove them as you read.
 
 ## Full product description
 
 ```text
-YomiBun is a Japanese pop-up dictionary that keeps your Bunpro reviews one click away while you read.
+YomiBun puts Bunpro inside your Japanese reading.
 
-Look up any word on a web page and YomiBun shows what it means — and, right beside the definition, where that word stands in your Bunpro studies. If a word is worth learning, add it to your Bunpro reviews without opening another tab. If it is already there and you want it gone, remove it just as fast. YomiBun turns reading practice and Bunpro review management into one habit.
+Look up any Japanese word on a web page and YomiBun shows its Bunpro level and whether it is already in your Bunpro reviews — right in the dictionary popup. Add a word to Bunpro reviews with one click. Remove it just as fast. Jump to the matching Bunpro page when you want to study it in full. Reading practice and review management become one habit.
 
-WHAT YOMIBUN ADDS
+BUNPRO IN THE POPUP
 
-• Bunpro review status in the popup — every matched Japanese entry shows its Bunpro level badge and whether it is already in your Bunpro reviews.
-• One-click add / remove — add a word to Bunpro reviews or take it back out directly from the dictionary popup. Changes go straight to your own Bunpro account.
-• Open in Bunpro — jump to the matching Bunpro vocabulary page when you want the full study view.
-• Study-style coloring (optional) — tint the Bunpro icon green, orange or white to show whether an item is Cloze, has sentences but no Cloze, or is translation-only. A fast way to choose what to read next.
-• Your own API key — enter your Bunpro API key in Settings → Bunpro. It is stored locally in your browser and sent only to api.bunpro.jp. The integration is off by default; when disabled (or with no key saved), YomiBun never contacts Bunpro.
+• See Bunpro level and review status for every matched word.
+• Add to or remove from Bunpro reviews with one click.
+• Open the matching Bunpro vocabulary page directly.
+• Optional study-style colors for Cloze, sentence-based, or translation-only items.
+• Connect with your own Bunpro API key (Settings → Bunpro). Stored locally, sent only to api.bunpro.jp. Off by default — YomiBun never contacts Bunpro unless you enable it.
 
-THE DICTIONARY UNDERNEATH
+Everything else is a solid Japanese pop-up dictionary underneath: importable dictionaries, audio, Anki export, and offline lookup.
 
-YomiBun is built on the open-source Yomitan engine, so the underlying dictionary experience is mature and well-tested:
+No ads, no tracking, no author-side servers. Free and open source (GPL-3.0).
 
-• Instant pop-up definitions on the web pages you read.
-• Importable dictionaries from thousands of community sources — JMdict/Jitendex, kanji, frequency, pitch-accent and pronunciation dictionaries.
-• Dedicated search page, omnibox keyword and clipboard lookup.
-• Native pronunciation audio plus custom audio sources.
-• AnkiConnect flashcard export, so you can use Bunpro, Anki, or both together.
-• Fully offline dictionary lookups. Dozens of languages are supported by the dictionary engine; the Bunpro integration itself is Japanese-only.
+YomiBun is an independent project, not affiliated with Yomitan or Bunpro Inc.
 
-PRIVACY AND OPEN SOURCE
-
-• No ads, no tracking, no author-operated servers.
-• Bunpro data is exchanged only with Bunpro, using the API key you save locally.
-• Free and open source (GPL-3.0), with a public privacy policy.
-
-CREDITS AND INDEPENDENCE
-
-YomiBun is an independent project. It is not affiliated with the Yomitan project, yomidevs, or Bunpro Inc. "Yomitan" and "Bunpro" are named only to describe the open-source codebase YomiBun builds on and the service YomiBun optionally connects to.
-
-Source code (bunpro-release branch): https://github.com/mwsmws22/yomitan/tree/bunpro-release
-Upstream Yomitan: https://yomitan.wiki
+Source (bunpro-release branch): https://github.com/mwsmws22/yomitan/tree/bunpro-release
 Privacy policy: https://mwsmws22.github.io/yomitan/privacy.html
 ```
 
