@@ -3,7 +3,7 @@
         "manifest_version": 3,
         "name": "YomiBun",
         "version": "$YOMITAN_VERSION",
-        "description": "Japanese pop-up dictionary with Bunpro built in: see review status, add words to Bunpro reviews, and remove them as you read.",
+        "description": "Japanese pop-up dictionary with Bunpro inside: review status, one-click add/remove, and study-mode colors as you read.",
         "author": {
             "email": "mwsmws22@users.noreply.github.com"
         },

@@ -2,9 +2,9 @@
 
 Copy for the Chrome Web Store / Firefox AMO product pages.
 
-## Short description (manifest / store summary, 125 chars)
+## Short description (manifest / store summary, 118 chars)
 
-> Japanese pop-up dictionary with Bunpro built in: see review status, add words to Bunpro reviews, and remove them as you read.
+> Japanese pop-up dictionary with Bunpro inside: review status, one-click add/remove, and study-mode colors as you read.
 
 ## Full product description
 
